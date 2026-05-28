@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dipphy Therapy</title>
+    {% load static %}
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .nav-link {
+            font-size: 28px;
+            font-weight: 600;
+            color: black;
+            text-align: center;
+            width: 25%;
+            border-right: 2px solid #7ecbff;
+        }
+
+        .nav-link:last-child {
+            border-right: none;
+        }
+
+        .nav-link:hover {
+            background-color: #eafeff;
+        }
+
+        .hero-img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .signup-btn {
+            background-color: #B2FBAB;
+            color: black;
+            font-weight: 700;
+            font-size: 25px;
+            text-align: center;
+            border-radius: 50px;
+            padding: 10px 20px;
+            text-decoration: none;
+            cursor: pointer;
+            border: 5px solid black;
+        }
+
+        .signup-btn:hover {
+            background-color: #A0EFA0;
+            color: white;
+        }
+
+        .hero-text {
+            font-size: 48px;
+            font-style: italic;
+            font-weight: 700;
+            color: #000;
+            margin-bottom: 12px;
+            line-height: 1.15;
+        }
+
+        .tagline-line {
+            font-size: 26px;
+            font-style: italic;
+            font-weight: 500;
+            color: #6375B5;
+            margin-top: 0;
+            line-height: 1.4;
+        }
+
+        .logo-text {
+            font-family: 'Fredoka', sans-serif;
+            display: flex;
+            align-items: flex-end;
+            gap: 10px;
+        }
+
+        .logo-main {
+            font-size: 90px;
+            font-weight: 700;
+            color: #515A7C;
+            letter-spacing: 1px;
+        }
+
+        .logo-sub {
+            font-size: 45px;
+            font-weight: 500;
+            color: #6375B5;
+            padding-bottom: 12px;
+        }
+
+        .custom-nav {
+            background-color: #DCF7F9;
+            width: 100%;
+        }
+
+        .hero-content {
+            margin-top: 0px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container-fluid px-5 mt-4">
+        <div class="d-flex justify-content-between align-items-center">
+            <h1 class="logo-text mb-0">
+                <span class="logo-main">DipPhy</span>
+                <span class="logo-sub">therapy</span>
+            </h1>
+            <a href="/form" class="signup-btn">Sign Up</a>
+        </div>
+
+        <nav class="nav mt-3 rounded shadow-sm justify-content-center custom-nav">
+            <a class="nav-link" href="/">Home</a>
+            <a class="nav-link" href="/about">About Us</a>
+            <a class="nav-link" href="/contact">Contact</a>
+            <a class="nav-link" href="/logout">Log Out</a>
+        </nav>
+        <div class="row mt-5 align-items-center">
+            <div class="col-md-6">
+                <div class="hero-content">
+                    <p class="hero-text">
+                        Making Health <br>
+                        Care Better Together
+                    </p>
+
+                    <p class="tagline-line">
+                        We help the angels of the<br>
+                        joints return to normal
+                    </p>
+                </div>
+            </div>
+
+            <!-- IMAGE -->
+            <div class="col-md-6 text-center">
+                <img src="{% static 'logo.png' %}" alt="logo" class="hero-img">
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
